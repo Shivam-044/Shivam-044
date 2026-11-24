@@ -1,28 +1,27 @@
 <div align="center">
 
 <!-- Architectural Gradient Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F172A,50:1E293B,100:0284C7&text=SHIVAM%20KUMAR&fontColor=F8FAFC&fontSize=44&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%E2%80%A2%20CYBERSECURITY%20%E2%80%A2%20SYSTEMS&descAlignY=60&descSize=13&animation=fadeIn" width="100%" alt="Shivam Kumar Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:090D16,45:0F172A,80:0369A1,100:06B6D4&text=SHIVAM%20KUMAR&fontColor=F8FAFC&fontSize=46&fontAlignY=36&desc=%E2%97%88%20%20SYSTEMS%20ENGINEERING%20%20%E2%80%A2%20%20DEFENSIVE%20SECURITY%20%20%E2%80%A2%20%20BACKEND%20ARCHITECTURE%20%20%E2%97%88&descAlignY=57&descSize=12&descColor=BAE6FD&animation=twinkling" width="100%" alt="Shivam Kumar Banner"/>
 
 <!-- Dynamic Typing Sub-header -->
 <a href="https://github.com/Shivam-044">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+things.+Solving+problems.+Understanding+systems.;B.Tech+Computer+Science+%26+Engineering+%E2%80%A2+Open+to+Opportunities;Backend+Architecture+%E2%80%A2+Threat+Detection+%E2%80%A2+Data+Structures" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=%5Bsys%40shivam%5D~%24+Building+resilient+backends+%26+security+telemetry.;%5Bsys%40shivam%5D~%24+B.Tech+CSE+%7C+Open+to+Software+%26+Security+Internships.;%5Bsys%40shivam%5D~%24+SIEM+Engines+%E2%80%A2+IoT+Threat+Detection+%E2%80%A2+DSA+Optimization" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Unified Slate-Accent Social Bar -->
+<!-- Unified Cyber-Cyan Social Bar -->
 <a href="https://github.com/Shivam-044">
-  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-090D16?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/shivam-kumar-cgc">
-  <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-090D16?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/>
 </a>
 <a href="mailto:shivamkumar440991@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-090D16?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email"/>
 </a>
 
 </div>
-
 ---
 
 ### `01 // OVERVIEW & ARCHITECTURE FOCUS`
