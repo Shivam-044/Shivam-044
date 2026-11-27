@@ -145,7 +145,11 @@
 <br />
 
 <div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shivam-044&bg_color=0D1117&color=BAE6FD&line=0EA5E9&point=67E8F9&area=true&hide_border=true&radius=8&custom_title=Contribution%20Activity%20%E2%80%94%20Last%2031%20Days" alt="GitHub contribution activity graph" />
+  <img
+    width="96%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Shivam-044&bg_color=0D1117&color=BAE6FD&line=0EA5E9&point=67E8F9&area=true&hide_border=true&radius=8&custom_title=Contribution%20Activity"
+    alt="GitHub Contribution Activity Graph"
+  />
 </div>
 
 ## `05 / CONTRIBUTION MATRIX`
