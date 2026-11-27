@@ -1,178 +1,177 @@
 <div align="center">
 
-<!-- Architectural Gradient Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:090D16,45:0F172A,80:0369A1,100:06B6D4&text=SHIVAM%20KUMAR&fontColor=F8FAFC&fontSize=46&fontAlignY=36&desc=%E2%97%88%20%20SYSTEMS%20ENGINEERING%20%20%E2%80%A2%20%20DEFENSIVE%20SECURITY%20%20%E2%80%A2%20%20BACKEND%20ARCHITECTURE%20%20%E2%97%88&descAlignY=57&descSize=12&descColor=BAE6FD&animation=twinkling" width="100%" alt="Shivam Kumar Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=225&color=0:070B14,38:0B1B31,72:075985,100:06B6D4&text=SHIVAM%20KUMAR&fontColor=F8FAFC&fontSize=48&fontAlignY=36&desc=NOETIC%20SYSTEMS%20%E2%80%A2%20DEFENSIVE%20SECURITY%20%E2%80%A2%20BACKEND%20ENGINEERING&descAlignY=58&descSize=13&descColor=BAE6FD&animation=fadeIn" width="100%" alt="Shivam Kumar — Noetic Systems Engineering" />
 
-<!-- Dynamic Typing Sub-header -->
 <a href="https://github.com/Shivam-044">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=%5Bsys%40shivam%5D~%24+Building+resilient+backends+%26+security+telemetry.;%5Bsys%40shivam%5D~%24+B.Tech+CSE+%7C+Open+to+Software+%26+Security+Internships.;%5Bsys%40shivam%5D~%24+SIEM+Engines+%E2%80%A2+IoT+Threat+Detection+%E2%80%A2+DSA+Optimization" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2800&pause=950&color=22D3EE&center=true&vCenter=true&width=760&lines=%5Bsys%40shivam%5D%3A%7E%24+Engineering+dependable+software%2C+one+system+at+a+time.;%5Bsys%40shivam%5D%3A%7E%24+Python+backends+%E2%80%A2+Java+applications+%E2%80%A2+Security+telemetry.;%5Bsys%40shivam%5D%3A%7E%24+B.Tech+CSE+%7C+Open+to+Software+%26+Security+Internships." alt="Terminal-style developer introduction" />
 </a>
 
-<br/>
+<p>
+  <a href="https://github.com/Shivam-044"><img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/shivam-kumar-cgc"><img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
+  <a href="mailto:shivamkumar440991@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1220?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
+</p>
 
-<!-- Unified Cyber-Cyan Social Bar -->
-<a href="https://github.com/Shivam-044">
-  <img src="https://img.shields.io/badge/GitHub-090D16?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/shivam-kumar-cgc">
-  <img src="https://img.shields.io/badge/LinkedIn-090D16?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/>
-</a>
-<a href="mailto:shivamkumar440991@gmail.com">
-  <img src="https://img.shields.io/badge/Email-090D16?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email"/>
-</a>
+<p>
+  <img src="https://img.shields.io/badge/FOCUS-DEFENSIVE%20SECURITY-0E7490?style=flat-square" alt="Focus: Defensive Security" />
+  <img src="https://img.shields.io/badge/BUILDING-BACKEND%20SYSTEMS-0E7490?style=flat-square" alt="Building backend systems" />
+  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS-0E7490?style=flat-square" alt="Open to internships" />
+</p>
 
 </div>
+
 ---
 
-### `01 // OVERVIEW & ARCHITECTURE FOCUS`
+## `01 / ENGINEERING PROFILE`
 
 <table>
   <tr>
-    <td width="55%" valign="top">
-      <h4>About Me</h4>
-      <p>
-        Computer Science undergraduate focused on turning complex concepts into resilient software—from modular Python backends and JavaFX desktop applications to real-time security telemetry engines.
-      </p>
-      <p>
-        I prioritize <b>clean separation of concerns</b>, predictable state management, and writing code engineered for maintainability rather than quick hacks.
-      </p>
+    <td width="56%" valign="top">
+      <h3>About</h3>
+      <p>I'm a Computer Science undergraduate interested in building dependable software and understanding how systems behave under real-world conditions.</p>
+      <p>My work spans modular Python applications, Java desktop software, algorithmic problem-solving, and defensive-security projects focused on log telemetry and anomaly detection.</p>
+      <p>I care about <b>clear architecture, explicit state, useful observability, and maintainable code</b>—not complexity for its own sake.</p>
     </td>
-    <td width="45%" valign="top">
-      <h4>Current Trajectory</h4>
+    <td width="44%" valign="top">
+      <h3>Current Focus</h3>
       <ul>
-        <li><b>Degree:</b> B.Tech in Computer Science & Engineering</li>
-        <li><b>Core Stack:</b> Python, Java, C++, SQL</li>
-        <li><b>Domains:</b> Defensive Security (SIEM/IoT), Backend Systems</li>
-        <li><b>Algorithms:</b> Active DSA & Complexity Optimization</li>
-        <li><b>Status:</b> Open to Software & Security Internships</li>
+        <li>Python-based security telemetry and anomaly detection</li>
+        <li>Java / JavaFX application architecture</li>
+        <li>Data structures, algorithms, and complexity analysis</li>
+        <li>Linux, SQL, and software engineering fundamentals</li>
       </ul>
+      <h3>Direction</h3>
+      <p>Software Engineering · Backend Systems · Defensive Security</p>
+      <p><b>Open to:</b> Software and cybersecurity internship opportunities.</p>
     </td>
   </tr>
 </table>
 
----
+## `02 / SELECTED SYSTEMS`
 
-### `02 // FEATURED ENGINEERING WORK`
-
-*Selected systems, security engines, and algorithmic repositories.*
+*Selected projects that demonstrate application design, security thinking, and problem-solving.*
 
 <table>
   <thead>
     <tr>
-      <th width="30%">Project</th>
-      <th width="50%">Architecture & Core Functionality</th>
+      <th width="28%">System</th>
+      <th width="52%">Engineering Focus</th>
       <th width="20%">Stack</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>
-        <a href="https://github.com/Shivam-044/GridSentinel-Edge"><b>GridSentinel-Edge</b></a><br/>
-        <sub><code>IoT Security • Anomaly Detection</code></sub>
+        <a href="https://github.com/Shivam-044/GridSentinel-Edge"><b>GridSentinel-Edge</b></a><br />
+        <sub>Smart-grid security · Anomaly detection</sub>
       </td>
-      <td>AI-assisted cyberattack detection system engineered to identify anomalous traffic and intrusion patterns on a smart-grid IoT testbed.</td>
-      <td><code>Python</code> <code>ML</code> <code>IoT</code></td>
+      <td>AI-assisted prototype exploring anomalous behavior in smart-grid / IoT telemetry, with a focus on threat signals and monitoring.</td>
+      <td><code>Python</code><br /><code>ML</code><br /><code>IoT</code></td>
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/Shivam-044/mini-siem"><b>Mini-SIEM</b></a><br/>
-        <sub><code>Log Telemetry • Alerting</code></sub>
+        <a href="https://github.com/Shivam-044/mini-siem"><b>Mini-SIEM</b></a><br />
+        <sub>Log telemetry · Alerting</sub>
       </td>
-      <td>Real-time log ingestion engine with automated suspicious activity rules, GeoIP threat mapping, and a web monitoring dashboard.</td>
-      <td><code>Python</code> <code>GeoIP</code> <code>Web</code></td>
+      <td>Log-ingestion and monitoring project with suspicious-activity rules, GeoIP enrichment, and a web-based dashboard.</td>
+      <td><code>Python</code><br /><code>GeoIP</code><br /><code>Web</code></td>
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/Shivam-044/Career-Development-Opportunity-Management-System"><b>Career Opportunity System</b></a><br/>
-        <sub><code>Desktop Application • MVC</code></sub>
+        <a href="https://github.com/Shivam-044/Career-Development-Opportunity-Management-System"><b>Career Development System</b></a><br />
+        <sub>Desktop application · OOP</sub>
       </td>
-      <td>Java desktop platform for structured tracking of technical skill milestones, internship pipelines, job applications, and interviews.</td>
-      <td><code>Java</code> <code>JavaFX</code> <code>OOP</code></td>
+      <td>Java application for organizing skill milestones, internship opportunities, job applications, and interview preparation.</td>
+      <td><code>Java</code><br /><code>JavaFX</code><br /><code>OOP</code></td>
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/Shivam-044/ATM_Simulation"><b>ATM Simulation Engine</b></a><br/>
-        <sub><code>Modular Package Design</code></sub>
+        <a href="https://github.com/Shivam-044/ATM_Simulation"><b>ATM Simulation Engine</b></a><br />
+        <sub>Package design · State logic</sub>
       </td>
-      <td>Transaction engine demonstrating decoupled Python package architecture, strict state transitions, and isolated business logic.</td>
-      <td><code>Python</code> <code>Architecture</code></td>
+      <td>Modular transaction simulation demonstrating package separation, controlled state transitions, and isolated business logic.</td>
+      <td><code>Python</code><br /><code>File I/O</code></td>
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/Shivam-044/LeetCode-DSA"><b>LeetCode & DSA Archive</b></a><br/>
-        <sub><code>Algorithms • Complexity</code></sub>
+        <a href="https://github.com/Shivam-044/LeetCode-DSA"><b>LeetCode / DSA Archive</b></a><br />
+        <sub>Algorithms · Complexity</sub>
       </td>
-      <td>Multi-language repository documenting optimal problem-solving patterns alongside formal time and space complexity breakdowns.</td>
-      <td><code>Python</code> <code>Java</code> <code>C++</code></td>
+      <td>Multi-language collection of problem solutions, implementation patterns, and time / space complexity analysis.</td>
+      <td><code>Python</code><br /><code>Java</code><br /><code>C++</code></td>
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/Shivam-044/library_management"><b>Library & Record Systems</b></a><br/>
-        <sub><code>Persistence • State Logic</code></sub>
+        <a href="https://github.com/Shivam-044/library_management"><b>Library Management</b></a><br />
+        <sub>Records · Persistence</sub>
       </td>
-      <td>Suite of structured data engines (<a href="https://github.com/Shivam-044/student-record-system">Student Records</a> & Library Management) implementing dynamic penalty rules and file-I/O persistence.</td>
-      <td><code>Python</code> <code>File I/O</code></td>
+      <td>Record-management project using structured data handling, file persistence, and rule-based fine calculations. Related: <a href="https://github.com/Shivam-044/student-record-system">Student Record System</a>.</td>
+      <td><code>Python</code><br /><code>File I/O</code></td>
     </tr>
   </tbody>
 </table>
 
 <div align="right">
-  <a href="https://github.com/Shivam-044?tab=repositories"><code>Explore all 14 repositories →</code></a>
+  <a href="https://github.com/Shivam-044?tab=repositories"><b>Browse all repositories ↗</b></a>
 </div>
 
----
-
-### `03 // TECHNICAL ARSENAL`
-
-<div align="left">
-
-**Languages**  
-<img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Python"/>
-<img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java"/>
-<img src="https://img.shields.io/badge/C-0F172A?style=flat-square&logo=c&logoColor=38BDF8" alt="C"/>
-<img src="https://img.shields.io/badge/C++-0F172A?style=flat-square&logo=cplusplus&logoColor=38BDF8" alt="C++"/>
-<img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="SQL"/>
-<img src="https://img.shields.io/badge/Bash-0F172A?style=flat-square&logo=gnubash&logoColor=38BDF8" alt="Bash"/>
-<img src="https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=38BDF8" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=38BDF8" alt="CSS3"/>
-
-**Frameworks, Tools & Environment**  
-<img src="https://img.shields.io/badge/JavaFX-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="JavaFX"/>
-<img src="https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=38BDF8" alt="Linux"/>
-<img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=38BDF8" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="GitHub"/>
-<img src="https://img.shields.io/badge/VS%20Code-0F172A?style=flat-square&logo=visualstudiocode&logoColor=38BDF8" alt="VS Code"/>
-
-</div>
-
----
-
-### `04 // GITHUB TELEMETRY`
+## `03 / TECHNICAL ARSENAL`
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Shivam-044&show_icons=true&hide_border=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&rank_icon=github" alt="GitHub Statistics"/>
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Shivam-044&layout=compact&hide_border=true&theme=transparent&title_color=38BDF8" alt="Most Used Languages"/>
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,mysql,html,css,bash,linux,git,github,vscode&perline=6" alt="Python, Java, C, C++, SQL, HTML, CSS, Bash, Linux, Git, GitHub and VS Code" />
 </div>
 
-<br/>
+| Area | Technologies |
+|---|---|
+| **Languages** | Python · Java · C · C++ · SQL · HTML · CSS · Bash |
+| **Libraries** | NumPy · pandas · Matplotlib |
+| **Application development** | JavaFX · Object-Oriented Programming |
+| **Tools & environment** | Linux · Git · GitHub · VS Code |
+| **Technical interests** | Defensive security · SIEM · IoT telemetry · Backend architecture · DSA |
+
+## `04 / GITHUB TELEMETRY`
 
 <div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shivam-044&bg_color=00000000&color=38BDF8&line=0284C7&point=38BDF8&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Shivam-044&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" alt="GitHub profile statistics" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Shivam-044&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=CBD5E1&langs_count=6" alt="Most used programming languages" />
 </div>
 
----
+<br />
 
 <div align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=Shivam-044&theme=dark&hide_border=true&background=0D1117&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak" />
+</div>
 
-*“Learn relentlessly. Build deliberately. Improve continuously.”*
+<br />
 
-<br/>
+<div align="center">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shivam-044&bg_color=0D1117&color=BAE6FD&line=0EA5E9&point=67E8F9&area=true&hide_border=true&radius=8&custom_title=Contribution%20Activity%20%E2%80%94%20Last%2031%20Days" alt="GitHub contribution activity graph" />
+</div>
 
-<a href="mailto:shivamkumar440991@gmail.com">
-  <img src="https://img.shields.io/badge/Start%20a%20Conversation-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Shivam"/>
-</a>
-<a href="https://www.linkedin.com/in/shivam-kumar-cgc">
-  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn Shivam"/>
-</a>
+## `05 / CONTRIBUTION MATRIX`
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shivam-044/Shivam-044/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shivam-044/Shivam-044/output/github-snake.svg" />
+    <img alt="Animated snake moving across the GitHub contribution grid" src="https://raw.githubusercontent.com/Shivam-044/Shivam-044/output/github-snake.svg" width="100%" />
+  </picture>
+</div>
+
+<details>
+  <summary><b>Open the 3D contribution calendar</b></summary>
+  <br />
+  <div align="center">
+    <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution calendar" width="100%" />
+  </div>
+</details>
+
+## `06 / CONNECT`
+
+<div align="center">
+  <p><i>Think clearly. Engineer deliberately. Build systems that last.</i></p>
+  <a href="mailto:shivamkumar440991@gmail.com"><img src="https://img.shields.io/badge/CONTACT%20ME-0E7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email" /></a>
+  <a href="https://www.linkedin.com/in/shivam-kumar-cgc"><img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="Connect on LinkedIn" /></a>
+  <br /><br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:06B6D4,45:075985,100:070B14" width="100%" alt="Footer gradient" />
 </div>
