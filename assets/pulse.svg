@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150" role="img" aria-label="GitHub activity for Shivam-044: contributions, streak and active days">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#075985"/></linearGradient>
+</defs>
+<style>
+text{font-family:ui-monospace, "JetBrains Mono", Consolas, monospace}
+.title{font-size:13px;fill:#94A3B8}
+.num{font-size:34px;font-weight:700;fill:#F8FAFC}
+.lab{font-size:12px;fill:#BAE6FD}
+.axis{font-size:12px;fill:#94A3B8}
+.bar{transform-box:fill-box;transform-origin:50% 100%;animation:rise .8s ease-out both}
+.live{animation:blink 2.4s ease-in-out infinite}
+@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.bar,.live{animation:none}}
+</style>
+<rect width="900" height="150" rx="12" fill="#070B14" stroke="#075985"/>
+<circle class="live" cx="32" cy="29" r="4" fill="#22D3EE"/>
+<text x="46" y="34" class="title">~/Shivam-044/pulse</text>
+<rect class="bar" x="28" y="110" width="22" height="2" rx="3" fill="url(#g)" style="animation-delay:0.00s"/><rect class="bar" x="62" y="110" width="22" height="2" rx="3" fill="url(#g)" style="animation-delay:0.06s"/><rect class="bar" x="96" y="110" width="22" height="2" rx="3" fill="url(#g)" style="animation-delay:0.12s"/><rect class="bar" x="130" y="110" width="22" height="2" rx="3" fill="url(#g)" style="animation-delay:0.18s"/><rect class="bar" x="164" y="110" width="22" height="2" rx="3" fill="url(#g)" style="animation-delay:0.24s"/><rect class="bar" x="198" y="110" width="22" height="2" rx="3" fill="url(#g)" style="animation-delay:0.30s"/><rect class="bar" x="232" y="110" width="22" height="2" rx="3" fill="url(#g)" style="animation-delay:0.36s"/><rect class="bar" x="266" y="110" width="22" height="2" rx="3" fill="url(#g)" style="animation-delay:0.42s"/><rect class="bar" x="300" y="110" width="22" height="2" rx="3" fill="url(#g)" style="animation-delay:0.48s"/><rect class="bar" x="334" y="110" width="22" height="2" rx="3" fill="url(#g)" style="animation-delay:0.54s"/><rect class="bar" x="368" y="110" width="22" height="2" rx="3" fill="url(#g)" style="animation-delay:0.60s"/><rect class="bar" x="402" y="110" width="22" height="2" rx="3" fill="url(#g)" style="animation-delay:0.66s"/>
+<line x1="28" y1="114" x2="436" y2="114" stroke="#075985"/>
+<text x="28" y="136" class="axis">12 weeks ago</text>
+<text x="436" y="136" class="axis" text-anchor="end">now</text>
+<text x="476" y="78" class="num">—</text><text x="476" y="100" class="lab">contributions / year</text><text x="650" y="78" class="num">—</text><text x="650" y="100" class="lab">day streak</text><text x="760" y="78" class="num">—</text><text x="760" y="100" class="lab">active / 30 days</text>
+</svg>

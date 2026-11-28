@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 50" width="900" height="50" role="img" aria-label="Skills: Python, Java, C and C++, SQL, Linux, Git, defensive security">
+<title>Skills: Python, Java, C and C++, SQL, Linux, Git, defensive security</title>
+<style>
+text{font-family:ui-monospace, "JetBrains Mono", Consolas, monospace}
+.chip{font-size:13px;fill:#BAE6FD}
+@media (prefers-reduced-motion:reduce){.chip{animation:none}}
+</style>
+<rect x="73.6" y="8" width="92.8" height="34" rx="17" fill="#0B1B31" stroke="#075985"/><circle cx="89.6" cy="25" r="3" fill="#22D3EE"/><text x="101.6" y="29" class="chip">Python</text>
+<rect x="178.4" y="8" width="77.2" height="34" rx="17" fill="#0B1B31" stroke="#075985"/><circle cx="194.4" cy="25" r="3" fill="#22D3EE"/><text x="206.4" y="29" class="chip">Java</text>
+<rect x="267.6" y="8" width="100.6" height="34" rx="17" fill="#0B1B31" stroke="#075985"/><circle cx="283.6" cy="25" r="3" fill="#22D3EE"/><text x="295.6" y="29" class="chip">C / C++</text>
+<rect x="380.2" y="8" width="69.4" height="34" rx="17" fill="#0B1B31" stroke="#075985"/><circle cx="396.2" cy="25" r="3" fill="#22D3EE"/><text x="408.2" y="29" class="chip">SQL</text>
+<rect x="461.6" y="8" width="85.0" height="34" rx="17" fill="#0B1B31" stroke="#075985"/><circle cx="477.6" cy="25" r="3" fill="#22D3EE"/><text x="489.6" y="29" class="chip">Linux</text>
+<rect x="558.6" y="8" width="69.4" height="34" rx="17" fill="#0B1B31" stroke="#075985"/><circle cx="574.6" cy="25" r="3" fill="#22D3EE"/><text x="586.6" y="29" class="chip">Git</text>
+<rect x="640.0" y="8" width="186.4" height="34" rx="17" fill="#0B1B31" stroke="#075985"/><circle cx="656.0" cy="25" r="3" fill="#22D3EE"/><text x="668.0" y="29" class="chip">Defensive security</text>
+</svg>
