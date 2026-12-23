@@ -12,25 +12,35 @@
 
 ## `01 / ABOUT`
 
-I'm a B.Tech CSE student who builds dependable software and defensive-security tools: Python backends, Java applications, log telemetry and anomaly detection. I care about clear architecture, explicit state and useful observability, and I'm open to software and security internships.
+I'm a B.Tech CSE student focused on backend development and defensive security. I build Python tools, Java desktop applications, log-monitoring utilities, and prototypes for analysing cyber-physical telemetry.
+
+I value readable code, clear architecture, reproducible experiments, and honest technical documentation. I'm currently strengthening my skills in software engineering, Linux, and cybersecurity, and I'm open to software development and security internship opportunities.
 
 <div align="center">
   <img src="assets/chips.svg" width="100%" alt="Skills: Python, Java, C and C++, SQL, Linux, Git, defensive security" />
 </div>
 
-## `02 / BEST WORK`
+## `02 / SELECTED PROJECTS`
 
 <p align="center">
-  <a href="https://github.com/Shivam-044/GridSentinel-Edge"><img src="assets/card-gridsentinel.svg" width="264" alt="GridSentinel-Edge: AI-assisted prototype spotting anomalous behavior in smart-grid and IoT telemetry. Python, ML, IoT." /></a>
-  <a href="https://github.com/Shivam-044/mini-siem"><img src="assets/card-minisiem.svg" width="264" alt="Mini-SIEM: log monitoring with detection rules, GeoIP enrichment and a web dashboard. Python, GeoIP, Web." /></a>
-  <a href="https://github.com/Shivam-044/Career-Development-Opportunity-Management-System"><img src="assets/card-careerforge.svg" width="264" alt="CareerForge: Java app for skill milestones, internships, applications and interview prep. Java, JavaFX, OOP." /></a>
+  <a href="https://github.com/Shivam-044/GridSentinel-Edge"><img src="assets/card-gridsentinel.svg" width="264" alt="GridSentinel-Edge: academic prototype analysing smart-grid and IoT telemetry for anomalous behaviour. Python, FastAPI, Streamlit, ESP32." /></a>
+  <a href="https://github.com/Shivam-044/mini-siem"><img src="assets/card-minisiem.svg" width="264" alt="Mini-SIEM: Python terminal tool that follows a log file and alerts on repeated failed-login attempts by IP address." /></a>
+  <a href="https://github.com/Shivam-044/Career-Development-Opportunity-Management-System"><img src="assets/card-careerforge.svg" width="264" alt="CareerForge: JavaFX and MySQL desktop application for managing skills, opportunities, applications and interviews." /></a>
 </p>
 
-<p align="right"><a href="https://github.com/Shivam-044?tab=repositories"><b>All repositories ↗</b></a></p>
+These projects represent three areas I enjoy working on: telemetry analysis, defensive-security tooling, and practical application development.
 
-## `03 / CONSISTENCY`
+<p align="right"><a href="https://github.com/Shivam-044?tab=repositories"><b>Explore all repositories ↗</b></a></p>
 
-<img src="assets/pulse.svg" width="100%" alt="Live GitHub activity strip: contributions in the last year, current day streak and active days in the last 30, updated daily." />
+## `03 / CURRENT FOCUS`
+
+- Building and documenting Python projects with tests and reproducible setup steps.
+- Learning defensive security concepts, Linux tooling, and log analysis.
+- Improving Java application architecture, database design, and maintainability.
+
+## `04 / CONSISTENCY`
+
+<img src="assets/pulse.svg" width="100%" alt="GitHub activity strip showing contribution and activity summaries, updated daily." />
 
 <div align="center">
   <sub>Think clearly. Engineer deliberately. Build systems that last.</sub>
