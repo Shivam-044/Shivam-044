@@ -1,6 +1,7 @@
 import glob
 import os
 import re
+import textwrap
 import unittest
 import xml.etree.ElementTree as ET
 
@@ -117,7 +118,7 @@ class CardTests(unittest.TestCase):
                 ) + 8 * (len(card["tags"]) - 1)
                 self.assertLessEqual(tag_right, build_cards.TAG_RIGHT)
                 self.assertLessEqual(
-                    len(__import__("textwrap").wrap(card["line"], build_cards.WRAP)),
+                    len(textwrap.wrap(card["line"], build_cards.WRAP)),
                     build_cards.MAX_LINES,
                 )
 
