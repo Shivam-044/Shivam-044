@@ -22,7 +22,7 @@ I'm a B.Tech CSE student who builds dependable software and defensive-security t
 
 <p align="center">
   <a href="https://github.com/Shivam-044/GridSentinel-Edge"><img src="assets/card-gridsentinel.svg" width="264" alt="GridSentinel-Edge: AI-assisted prototype spotting anomalous behavior in smart-grid and IoT telemetry. Python, ML, IoT." /></a>
-  <a href="https://github.com/Shivam-044/mini-siem"><img src="assets/card-minisiem.svg" width="264" alt="Mini-SIEM: log monitoring with detection rules, GeoIP enrichment and a web dashboard. Python, GeoIP, Web." /></a>
+  <a href="https://github.com/Shivam-044/mini-siem"><img src="assets/card-minisiem.svg" width="264" alt="Mini-SIEM: Python command-line SSH log monitor with IPv4 validation and threshold-based alerts." /></a>
   <a href="https://github.com/Shivam-044/Career-Development-Opportunity-Management-System"><img src="assets/card-careerforge.svg" width="264" alt="CareerForge: Java app for skill milestones, internships, applications and interview prep. Java, JavaFX, OOP." /></a>
 </p>
 
