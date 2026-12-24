@@ -8,6 +8,8 @@
   <a href="mailto:shivamkumar440991@gmail.com"><b>Email</b></a>
 </p>
 
+<p><sub>SVG animations respect reduced-motion preferences · <a href="docs/animation.md">animation notes</a></sub></p>
+
 </div>
 
 ## 01 / ABOUT
