@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Shivam Kumar. Backend engineering and defensive security. An animated terminal boot sequence resolves into his name." />
+<img src="assets/hero.svg" width="100%" alt="Shivam Kumar. Backend engineering and defensive security. An animated terminal introduction resolves into his name." />
 
 <p>
   <a href="https://github.com/Shivam-044"><b>GitHub</b></a> &nbsp;·&nbsp;
@@ -10,37 +10,37 @@
 
 </div>
 
-## `01 / ABOUT`
+## 01 / ABOUT
 
-I'm a B.Tech CSE student focused on backend development and defensive security. I build Python tools, Java desktop applications, log-monitoring utilities, and prototypes for analysing cyber-physical telemetry.
+I'm a B.Tech CSE student focused on backend engineering and defensive security, building Python tools, Java desktop applications, and prototypes for log analysis and cyber-physical telemetry.
 
-I value readable code, clear architecture, reproducible experiments, and honest technical documentation. I'm currently strengthening my skills in software engineering, Linux, and cybersecurity, and I'm open to software development and security internship opportunities.
+I value readable code, automated tests, clear architecture, and honest technical documentation, and I'm open to software development and cybersecurity internships.
 
 <div align="center">
-  <img src="assets/chips.svg" width="100%" alt="Skills: Python, Java, C and C++, SQL, Linux, Git, defensive security" />
+  <img src="assets/chips.svg" width="100%" alt="Technologies and focus areas: Python, Java, C and C++ basics, SQL, Linux, Git, and defensive security." />
 </div>
 
-## `02 / SELECTED PROJECTS`
+## 02 / SELECTED PROJECTS
 
 <p align="center">
-  <a href="https://github.com/Shivam-044/GridSentinel-Edge"><img src="assets/card-gridsentinel.svg" width="264" alt="GridSentinel-Edge: academic prototype analysing smart-grid and IoT telemetry for anomalous behaviour. Python, FastAPI, Streamlit, ESP32." /></a>
-  <a href="https://github.com/Shivam-044/mini-siem"><img src="assets/card-minisiem.svg" width="264" alt="Mini-SIEM: Python terminal tool that follows a log file and alerts on repeated failed-login attempts by IP address." /></a>
-  <a href="https://github.com/Shivam-044/Career-Development-Opportunity-Management-System"><img src="assets/card-careerforge.svg" width="264" alt="CareerForge: JavaFX and MySQL desktop application for managing skills, opportunities, applications and interviews." /></a>
+  <a href="https://github.com/Shivam-044/GridSentinel-Edge"><img src="assets/card-gridsentinel.svg" width="264" alt="GridSentinel-Edge: lab-scale prototype for anomaly detection in smart-grid and IoT telemetry. Python, FastAPI, ESP32." /></a>
+  <a href="https://github.com/Shivam-044/mini-siem"><img src="assets/card-minisiem.svg" width="264" alt="Mini-SIEM: Python command-line tool that follows local SSH logs and alerts on repeated failed logins by IP address." /></a>
+  <a href="https://github.com/Shivam-044/Career-Development-Opportunity-Management-System"><img src="assets/card-careerforge.svg" width="264" alt="CareerForge: JavaFX and MySQL desktop application for tracking skills, opportunities, applications, and interviews." /></a>
 </p>
 
-These projects represent three areas I enjoy working on: telemetry analysis, defensive-security tooling, and practical application development.
+These projects cover three areas I enjoy building in: cyber-physical telemetry, defensive-security tooling, and practical desktop software. GridSentinel is an academic testbed prototype, not a validated production-grid detection system.
 
 <p align="right"><a href="https://github.com/Shivam-044?tab=repositories"><b>Explore all repositories ↗</b></a></p>
 
-## `03 / CURRENT FOCUS`
+## 03 / CURRENT FOCUS
 
-- Building and documenting Python projects with tests and reproducible setup steps.
-- Learning defensive security concepts, Linux tooling, and log analysis.
-- Improving Java application architecture, database design, and maintainability.
+- Building Python projects with tests, clear setup steps, and maintainable structure.
+- Learning defensive security, Linux tooling, and log analysis.
+- Improving Java application architecture, database design, and software quality.
 
-## `04 / CONSISTENCY`
+## 04 / CONSISTENCY
 
-<img src="assets/pulse.svg" width="100%" alt="GitHub activity strip showing contribution and activity summaries, updated daily." />
+<img src="assets/pulse.svg" width="100%" alt="GitHub activity summary showing contributions over the last year, current contribution streak, and active days in the last 30 days. Updated daily." />
 
 <div align="center">
   <sub>Think clearly. Engineer deliberately. Build systems that last.</sub>
