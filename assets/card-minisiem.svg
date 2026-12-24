@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 170" width="264" height="170" role="img" aria-label="Mini-SIEM: Log monitoring with detection rules, GeoIP enrichment and a web dashboard.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 170" width="264" height="170" role="img" aria-label="Mini-SIEM: Python command-line SSH log monitor with IPv4 validation and threshold-based alerts.">
 <title>Mini-SIEM</title>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1B31"/><stop offset="1" stop-color="#070B14"/></linearGradient>
@@ -19,7 +19,7 @@ text{font-family:ui-monospace, "JetBrains Mono", Consolas, monospace}
 <rect x="24" y="0" width="216" height="2" fill="url(#top)"/>
 <g transform="translate(-16 0)"><g stroke-width="1.6" stroke-linecap="round"><path d="M232 30h30" stroke="#075985"/><path d="M232 42h30" stroke="#22D3EE"/><path d="M232 54h30" stroke="#075985"/></g><circle cx="268" cy="42" r="3" fill="#22D3EE"/></g>
 <text x="24" y="46" class="title">Mini-SIEM</text>
-<text x="24" y="66" class="sub">Log telemetry · Alerting</text>
-<text x="24" y="88" class="desc">Log monitoring with detection</text><text x="24" y="104" class="desc">rules, GeoIP enrichment and a</text><text x="24" y="120" class="desc">web dashboard.</text>
-<rect x="24.0" y="136" width="61.2" height="24" rx="6" fill="none" stroke="#075985"/><text x="33.0" y="152" class="tag">Python</text><rect x="93.2" y="136" width="54.0" height="24" rx="6" fill="none" stroke="#075985"/><text x="102.2" y="152" class="tag">GeoIP</text><rect x="155.2" y="136" width="39.6" height="24" rx="6" fill="none" stroke="#075985"/><text x="164.2" y="152" class="tag">Web</text>
+<text x="24" y="66" class="sub">SSH log monitor · CLI</text>
+<text x="24" y="88" class="desc">Live log monitoring with</text><text x="24" y="104" class="desc">IPv4 validation and</text><text x="24" y="120" class="desc">threshold-based alerts.</text>
+<rect x="24" y="136" width="61.2" height="24" rx="6" fill="none" stroke="#075985"/><text x="33" y="152" class="tag">Python</text><rect x="93.2" y="136" width="54.0" height="24" rx="6" fill="none" stroke="#075985"/><text x="102.2" y="152" class="tag">IPv4</text><rect x="155.2" y="136" width="39.6" height="24" rx="6" fill="none" stroke="#075985"/><text x="164.2" y="152" class="tag">CI</text>
 </svg>
