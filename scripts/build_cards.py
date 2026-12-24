@@ -1,6 +1,7 @@
-"""Write assets/card-*.svg: three project cards from one template so they stay consistent.
+"""Write assets/card-*.svg from one source of truth.
 
-Standard library only. Run: python3 scripts/build_cards.py
+Standard library only. Run from the repository root:
+    python scripts/build_cards.py
 """
 import textwrap
 from xml.sax.saxutils import escape
@@ -8,14 +9,16 @@ from xml.sax.saxutils import escape
 FONT = 'ui-monospace, "JetBrains Mono", Consolas, monospace'
 WRAP = 30
 MAX_LINES = 3
+MAX_TAGS = 3
 TAG_CHAR = 7.2
+TAG_RIGHT = 240
 
 CARDS = {
     "gridsentinel": {
         "title": "GridSentinel-Edge",
-        "sub": "Smart-grid security \u00b7 IoT",
-        "line": "AI-assisted prototype spotting anomalous behavior in smart-grid and IoT telemetry.",
-        "tags": ["Python", "ML", "IoT"],
+        "sub": "Smart-grid · IoT security",
+        "line": "Prototype for anomaly detection in smart-grid and IoT telemetry.",
+        "tags": ["Python", "FastAPI", "ESP32"],
         "phase": 0,
         "glyph": ('<g fill="none" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round">'
                   '<path d="M232 56a24 24 0 0 1 24 -24"/><path d="M232 56a16 16 0 0 1 16 -16"/>'
@@ -23,9 +26,9 @@ CARDS = {
     },
     "minisiem": {
         "title": "Mini-SIEM",
-        "sub": "Log telemetry \u00b7 Alerting",
-        "line": "Log monitoring with detection rules, GeoIP enrichment and a web dashboard.",
-        "tags": ["Python", "GeoIP", "Web"],
+        "sub": "SSH logs · CLI alerts",
+        "line": "Monitors local SSH logs and alerts on repeated failed logins by IP.",
+        "tags": ["Python", "IPv4", "CLI"],
         "phase": 1,
         "glyph": ('<g stroke-width="1.6" stroke-linecap="round"><path d="M232 30h30" stroke="#075985"/>'
                   '<path d="M232 42h30" stroke="#22D3EE"/><path d="M232 54h30" stroke="#075985"/></g>'
@@ -33,9 +36,9 @@ CARDS = {
     },
     "careerforge": {
         "title": "CareerForge",
-        "sub": "Desktop app \u00b7 OOP",
-        "line": "Java app for skill milestones, internships, applications and interview prep.",
-        "tags": ["Java", "JavaFX", "OOP"],
+        "sub": "Career tracking · Desktop",
+        "line": "Desktop tracker for skills, opportunities, applications and interviews.",
+        "tags": ["Java", "JavaFX", "MySQL"],
         "phase": 2,
         "glyph": ('<polyline points="232,56 232,48 244,48 244,40 256,40 256,32 268,32" fill="none" '
                   'stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>'),
@@ -44,18 +47,31 @@ CARDS = {
 
 
 def render_card(card):
+    """Render a project card and fail early if text or tags exceed its layout."""
     lines = textwrap.wrap(card["line"], WRAP)
     if len(lines) > MAX_LINES:
-        raise ValueError(f"{card['title']}: description wraps to {len(lines)} lines")
-    desc = "".join(f'<text x="24" y="{88 + i * 16}" class="desc">{escape(t)}</text>'
-                   for i, t in enumerate(lines))
+        raise ValueError(f'{card["title"]}: description wraps to {len(lines)} lines')
+    if len(card["tags"]) > MAX_TAGS:
+        raise ValueError(f'{card["title"]}: use at most {MAX_TAGS} technology tags')
+
+    desc = "".join(
+        f'<text x="24" y="{88 + i * 16}" class="desc">{escape(line)}</text>'
+        for i, line in enumerate(lines)
+    )
+
     tags, x = [], 24.0
-    for t in card["tags"]:
-        w = len(t) * TAG_CHAR + 18
-        tags.append(f'<rect x="{x:.1f}" y="136" width="{w:.1f}" height="24" rx="6" fill="none" stroke="#075985"/>'
-                    f'<text x="{x + 9:.1f}" y="152" class="tag">{escape(t)}</text>')
-        x += w + 8
-    delay = f"-{card['phase'] * 1.3:.1f}s"
+    for tag in card["tags"]:
+        width = len(tag) * TAG_CHAR + 18
+        tags.append(
+            f'<rect x="{x:.1f}" y="136" width="{width:.1f}" height="24" rx="6" '
+            f'fill="none" stroke="#075985"/>'
+            f'<text x="{x + 9:.1f}" y="152" class="tag">{escape(tag)}</text>'
+        )
+        x += width + 8
+    if x - 8 > TAG_RIGHT:
+        raise ValueError(f'{card["title"]}: technology tags exceed the card width')
+
+    delay = f'-{card["phase"] * 1.3:.1f}s'
     title = escape(card["title"])
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 170" width="264" height="170" role="img" aria-label="{title}: {escape(card["line"])}">
 <title>{title}</title>
@@ -87,8 +103,8 @@ text{{font-family:{FONT}}}
 
 def main():
     for slug, card in CARDS.items():
-        with open(f"assets/card-{slug}.svg", "w", encoding="utf-8") as f:
-            f.write(render_card(card))
+        with open(f"assets/card-{slug}.svg", "w", encoding="utf-8") as output:
+            output.write(render_card(card))
 
 
 if __name__ == "__main__":
